@@ -1803,6 +1803,7 @@
           <div class="func-icon"><i class="ti ti-chalkboard" aria-hidden="true"></i></div>
           <h3>인력 전문성 교육 지원</h3>
           <p>산재병원 소속 의료전문직의 역량 강화를 위한 교육자료를 개발하고 전문성 함양 프로그램을 운영합니다.</p>
+          <a href="education.html" class="func-link">교육자료 · 상지/하지절단 재활 강의 <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
         </div>
 
       </div>
@@ -3937,10 +3938,37 @@
         <button class="pub-filter-btn active" data-filter="all">전체</button>
         <button class="pub-filter-btn" data-filter="report">연구보고서</button>
         <button class="pub-filter-btn" data-filter="guide">가이드 · 매뉴얼</button>
+        <button class="pub-filter-btn" data-filter="symposium">심포지엄 자료집</button>
       </div>
 
       <!-- 발간자료 목록 -->
             <div class="pub-list" id="pubList">
+
+        <!-- 심포지엄 자료집: 매년 아래 acc-row를 한 줄씩 추가 (상세는 symposium.html) -->
+        <div class="acc-item" data-type="symposium">
+          <div class="acc-header" onclick="toggleAcc(this)">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span class="acc-year">심포지엄 자료집</span>
+              <span class="acc-count">2건</span>
+            </div>
+            <div class="acc-right">
+              <a href="symposium.html" class="acc-annual">심포지엄 페이지 →</a>
+              <i class="ti ti-chevron-down acc-chevron" aria-hidden="true"></i>
+            </div>
+          </div>
+          <div class="acc-body">
+          <div class="acc-row">
+            <span class="acc-badge">2026 · 제1회</span>
+            <span class="acc-title">제1회 산재 의료재활 심포지엄 자료집 — 산재 의료재활의 오늘, 그리고 내일을 함께 그리다</span>
+            <a href="symposium/2026/rmrc-symposium-2026-proceedings.pdf" target="_blank" rel="noopener" class="acc-dl">↓ 바로가기</a>
+          </div>
+          <div class="acc-row">
+            <span class="acc-badge">2026 · 제1회</span>
+            <span class="acc-title">패널 토론문 4편 — 이자호 · 최동환 · 이강표 · 김노을</span>
+            <a href="symposium.html#panel-2026" class="acc-dl">↓ 바로가기</a>
+          </div>
+          </div>
+        </div>
 
         <div class="acc-item" data-type="report">
           <div class="acc-header" onclick="toggleAcc(this)">
