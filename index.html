@@ -2020,6 +2020,63 @@
     </div>
   </section>
 
+  <!-- ===================================================
+       국가연구과제 공고 안내 띠 (데이터: grants-data.js, 상세: grants.html)
+  =================================================== -->
+  <section id="grants-band" class="gb" aria-label="국가연구과제 공고">
+    <div class="container gb-in">
+      <div class="gb-text">
+        <div class="gb-eyebrow">Research Funding Calls</div>
+        <h2 class="gb-title">국가연구과제 공고</h2>
+        <p class="gb-desc">재활의학연구센터가 지원할 수 있는 범부처 R&amp;D와 공공기관 연구공모를 모아, 마감일과 함께 매주 정리합니다.</p>
+        <div class="gb-btns">
+          <a href="grants.html" class="gb-btn gb-btn-primary"><i class="ti ti-file-search" aria-hidden="true"></i> 공고 전체 보기</a>
+          <a href="grants.html#cycle" class="gb-btn"><i class="ti ti-calendar-time" aria-hidden="true"></i> 해마다 공고 나오는 시기</a>
+        </div>
+      </div>
+      <a href="grants.html" class="gb-card" aria-label="국가연구과제 공고 페이지로 이동">
+        <div class="gb-stats">
+          <div><b id="gb-open">-</b><span>접수 중</span></div>
+          <div><b id="gb-planned">-</b><span>공고 예정</span></div>
+        </div>
+        <div class="gb-next" id="gb-next">
+          <div class="gb-next-label">가장 가까운 마감</div>
+          <div class="gb-next-row"><span class="gb-dday">-</span><div><div class="gb-name">공고를 불러오는 중입니다</div><div class="gb-org"></div></div></div>
+        </div>
+        <div class="gb-updated" id="gb-updated"></div>
+      </a>
+    </div>
+  </section>
+  <style>
+    #grants-band.gb { background:var(--color-bg-alt); padding:56px 0; border-top:1px solid var(--color-border); border-bottom:1px solid var(--color-border); }
+    .gb-in { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+    .gb-eyebrow { font-family:'Playfair Display',serif; font-style:italic; font-size:14px; color:var(--color-accent); margin-bottom:8px; }
+    .gb-title { font-size:30px; font-weight:800; letter-spacing:-0.035em; line-height:1.25; margin:0 0 12px; color:#1a2b4a; }
+    .gb-desc { font-size:14px; line-height:1.85; color:var(--color-text-muted); margin:0 0 18px; }
+    .gb-btns { display:flex; gap:10px; flex-wrap:wrap; }
+    .gb-btn { display:inline-flex; align-items:center; gap:6px; padding:10px 18px; border-radius:10px; font-size:13.5px; font-weight:700;
+      border:1px solid var(--color-border); background:#fff; color:var(--color-text); text-decoration:none; transition:all .2s; }
+    .gb-btn:hover { border-color:var(--color-accent); color:var(--color-accent); }
+    .gb-btn-primary { background:#1a2b4a; border-color:#1a2b4a; color:#fff; }
+    .gb-btn-primary:hover { background:var(--color-accent); border-color:var(--color-accent); color:#fff; }
+    .gb-card { display:block; background:#fff; border:1px solid var(--color-border); border-radius:16px; padding:22px 24px; text-decoration:none; color:inherit;
+      box-shadow:0 6px 18px rgba(15,23,42,.06); transition:transform .2s, box-shadow .2s; }
+    .gb-card:hover { transform:translateY(-3px); box-shadow:0 14px 30px -8px rgba(15,23,42,.18); }
+    .gb-stats { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
+    .gb-stats > div { background:var(--color-bg-alt); border-radius:12px; padding:12px 14px; }
+    .gb-stats b { display:block; font-family:'Playfair Display',serif; font-size:30px; line-height:1.1; color:#1a2b4a; }
+    .gb-stats span { font-size:12px; color:var(--color-text-light); font-weight:600; }
+    .gb-next { border-top:1px solid var(--color-border); padding-top:14px; }
+    .gb-next-label { font-size:11px; font-weight:700; letter-spacing:1px; color:var(--color-accent); margin-bottom:8px; }
+    .gb-next-row { display:flex; gap:14px; align-items:flex-start; }
+    .gb-dday { font-family:'Playfair Display',serif; font-weight:700; font-size:22px; color:#1a2b4a; white-space:nowrap; min-width:52px; }
+    .gb-dday.soon { color:#b91c1c; }
+    .gb-name { font-size:14px; font-weight:700; line-height:1.5; letter-spacing:-0.01em; }
+    .gb-org { font-size:12px; color:var(--color-text-light); margin-top:3px; }
+    .gb-updated { font-size:11px; color:var(--color-text-light); margin-top:12px; text-align:right; }
+    @media(max-width:900px) { .gb-in { grid-template-columns:1fr; gap:24px; } .gb-title { font-size:25px; } #grants-band.gb { padding:44px 0; } }
+  </style>
+
   <!-- RMRC 논문 리뷰: 논문 상세 요약 모달 -->
   <div class="review-modal-overlay" id="reviewModalOverlay" role="presentation">
     <div class="review-modal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitleEn">
@@ -4925,6 +4982,55 @@
   var label='이전 소식 보기 ('+(cards.length-SHOW)+')'; btn.textContent=label;
   btn.addEventListener('click',function(){ var open=grid.classList.toggle('show-all'); btn.textContent=open?'접기':label; });
   grid.parentNode.insertBefore(btn,grid.nextSibling);
+})();
+</script>
+<script>
+/* 상단 '더보기' 드롭다운: 클릭으로 열고 닫기, 바깥 클릭·Esc·메뉴 선택 시 닫기 */
+(function(){
+  var dd=document.querySelector('.pc-nav .dropdown'); if(!dd) return;
+  var btn=dd.querySelector('.dropdown-btn'), menu=dd.querySelector('.dropdown-menu');
+  function set(open){ dd.classList.toggle('open',open); btn.setAttribute('aria-expanded',open?'true':'false'); }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); set(!dd.classList.contains('open')); });
+  menu.addEventListener('click',function(){ set(false); });
+  document.addEventListener('click',function(e){ if(!dd.contains(e.target)) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ set(false); } });
+})();
+</script>
+<script src="grants-data.js"></script>
+<script>
+/* 국가연구과제 공고 안내 띠: grants-data.js 의 공고로 접수 중 건수와 가장 가까운 마감을 표시 */
+(function(){
+  var band=document.getElementById('grants-band'); if(!band || typeof GRANT_CALLS==='undefined') return;
+  var DAY=86400000;
+  var t=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  var today=new Date(t+'T00:00:00Z');
+  function d(s){ return new Date(s+'T00:00:00Z'); }
+  function fmt(s){ var x=s.split('-'); return x[0]+'. '+(+x[1])+'. '+(+x[2])+'.'; }
+  var open=[], planned=0;
+  GRANT_CALLS.forEach(function(c){
+    if(c.planned){ planned++; return; }
+    var o=d(c.open), cl=d(c.close);
+    if(today>cl) return;
+    if(today<o){ planned++; return; }
+    open.push({c:c,left:Math.round((cl-today)/DAY)});
+  });
+  open.sort(function(a,b){ return a.left-b.left; });
+  document.getElementById('gb-open').textContent=open.length;
+  document.getElementById('gb-planned').textContent=planned;
+  var next=document.getElementById('gb-next');
+  if(open.length){
+    var n=open[0];
+    next.querySelector('.gb-dday').textContent=n.left===0?'D-DAY':'D-'+n.left;
+    next.querySelector('.gb-dday').classList.toggle('soon',n.left<=7);
+    next.querySelector('.gb-name').textContent=n.c.title;
+    next.querySelector('.gb-org').textContent=n.c.ministry+' · '+n.c.agency+' · 마감 '+fmt(n.c.close);
+  } else {
+    next.querySelector('.gb-dday').textContent='—';
+    next.querySelector('.gb-name').textContent='지금 접수 중인 공고가 없습니다';
+    next.querySelector('.gb-org').textContent='해마다 공고가 나오는 시기를 공고 페이지에서 확인해 보세요.';
+  }
+  if(typeof UPDATED!=='undefined') document.getElementById('gb-updated').textContent='최종 확인 '+fmt(UPDATED);
+  band.classList.add('ready');
 })();
 </script>
 </body>
