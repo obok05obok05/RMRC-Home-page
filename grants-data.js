@@ -8,11 +8,26 @@
      마감 후 1년이 지나면 화면에서 자동으로 숨긴다.
    - UPDATED: 마지막으로 공고를 확인한 날짜(YYYY-MM-DD).
 ===================================================== */
-var UPDATED = '2026-12-02';
+var UPDATED = '2026-12-07';
 
 var CATEGORIES = ['재활·보조기기', '의료기기', '보건의료', '산재·정책', '기초연구'];
 
 var GRANT_CALLS = [
+  {
+    id: 'mfds-contract-rnd-2027-1',
+    title: '2027년도 식품의약품안전처 제1차 용역연구개발과제 주관연구기관 공모',
+    ministry: '식품의약품안전처',
+    agency: '식품의약품안전평가원',
+    noticeNo: '식품의약품안전평가원 공고 제2026-378호',
+    categories: ['의료기기'],
+    open: '2026-11-06',
+    close: '2026-12-07',
+    closeTime: '11:00',
+    summary: '식품·의약품·의료기기 등 5개 세부사업 54개 용역연구개발과제의 주관연구기관을 뽑습니다. 의료기기 등 안전관리 세부사업은 8개 과제(2027년 연구비 1,050백만 원)이며, 식약처 연구관리시스템(rnd.mfds.go.kr)에서 접수합니다.',
+    url: 'https://www.syu.ac.kr/rnd/%EC%8B%9D%ED%92%88%EC%9D%98%EC%95%BD%ED%92%88%EC%95%88%EC%A0%84%EC%B2%98-2027%EB%85%84%EB%8F%84-%EC%8B%9D%ED%92%88%EC%9D%98%EC%95%BD%ED%92%88%EC%95%88%EC%A0%84%EC%B2%98-%EC%A0%9C1%EC%B0%A8-%EC%9A%A9/',
+    source: '삼육대학교 산학협력단 게시(원공고: 식품의약품안전평가원)',
+    checked: '2026-12-07'
+  },
   {
     id: 'nrf-basic-individual-2027-1',
     title: '2027년도 과학기술정보통신부 기초연구사업(개인연구) 1차 신규과제 공모',
@@ -26,7 +41,7 @@ var GRANT_CALLS = [
     summary: '리더연구·핵심연구·도약형 등 개인 단위 기초연구 신규과제를 뽑습니다. 분야 제한 없이 재활·보건 분야 연구자도 지원할 수 있습니다. 접수 기간은 IRIS 신진연구(유형B) 공고 기준이며, 세부 사업별 일정은 원문에서 확인해 주세요.',
     url: 'https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024742&ancmPrg=ancmPre',
     source: 'IRIS 사업공고',
-    checked: '2026-12-02'
+    checked: '2026-12-07'
   },
   {
     id: 'kmdf-clinical-trial-2027',
@@ -39,7 +54,7 @@ var GRANT_CALLS = [
     summary: '사업단이 2026년 11월 26일 공고 계획을 미리 알렸습니다. 임상시험 승인서 등 필수 서류를 미리 갖춰 두라고 안내했습니다.',
     url: 'https://www.kmdf.org/',
     source: '범부처의료기기연구개발사업단',
-    checked: '2026-12-02'
+    checked: '2026-12-07'
   },
   {
     id: 'moel-paternal-exposure-2026',
