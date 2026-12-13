@@ -8,25 +8,26 @@
      마감 후 1년이 지나면 화면에서 자동으로 숨긴다.
    - UPDATED: 마지막으로 공고를 확인한 날짜(YYYY-MM-DD).
 ===================================================== */
-var UPDATED = '2026-12-07';
+var UPDATED = '2026-12-14';
 
 var CATEGORIES = ['재활·보조기기', '의료기기', '보건의료', '산재·정책', '기초연구'];
 
 var GRANT_CALLS = [
   {
     id: 'mfds-contract-rnd-2027-1',
-    title: '2027년도 식품의약품안전처 제1차 용역연구개발과제 주관연구기관 공모',
+    title: '2027년도 식품의약품안전처 제1차 용역연구개발과제 주관연구기관 공모 재공고',
     ministry: '식품의약품안전처',
     agency: '식품의약품안전평가원',
-    noticeNo: '식품의약품안전평가원 공고 제2026-378호',
+    noticeNo: '식품의약품안전평가원 공고 제2026-408호',
     categories: ['의료기기'],
-    open: '2026-11-06',
-    close: '2026-12-07',
+    posted: '2026-12-10',
+    open: '2026-12-10',
+    close: '2026-12-17',
     closeTime: '11:00',
-    summary: '식품·의약품·의료기기 등 5개 세부사업 54개 용역연구개발과제의 주관연구기관을 뽑습니다. 의료기기 등 안전관리 세부사업은 8개 과제(2027년 연구비 1,050백만 원)이며, 식약처 연구관리시스템(rnd.mfds.go.kr)에서 접수합니다.',
-    url: 'https://www.syu.ac.kr/rnd/%EC%8B%9D%ED%92%88%EC%9D%98%EC%95%BD%ED%92%88%EC%95%88%EC%A0%84%EC%B2%98-2027%EB%85%84%EB%8F%84-%EC%8B%9D%ED%92%88%EC%9D%98%EC%95%BD%ED%92%88%EC%95%88%EC%A0%84%EC%B2%98-%EC%A0%9C1%EC%B0%A8-%EC%9A%A9/',
-    source: '삼육대학교 산학협력단 게시(원공고: 식품의약품안전평가원)',
-    checked: '2026-12-07'
+    summary: '제1차 공모(2026. 11. 6. ~ 12. 7.)의 14개 과제(단년 2개, 다년 12개)를 다시 공모합니다. 의료기기 등 안전관리 세부사업은 디지털 조직병리 검사기기 허가심사 방안 마련 연구, 최신 국제규격(ISO·IEC)을 반영한 의료기기 기준규격 국제부합화 연구 2개 과제(2027년 연구비 440백만 원)이며, 식약처 연구관리시스템(rnd.mfds.go.kr)에서 접수합니다.',
+    url: 'https://mfds.go.kr/brd/m_74/view.do?seq=45265',
+    source: '식품의약품안전처 공지(과제 목록: 삼육대학교 산학협력단 게시)',
+    checked: '2026-12-14'
   },
   {
     id: 'nrf-basic-individual-2027-1',
@@ -71,6 +72,19 @@ var GRANT_CALLS = [
     url: 'https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100147',
     source: '고용노동부 공지사항',
     checked: '2026-12-02'
+  },
+  {
+    id: 'kead-edi-research-2027',
+    title: '2027년 EDI 연구과제 공모',
+    ministry: '고용노동부',
+    agency: '한국장애인고용공단 고용개발원',
+    categories: ['산재·정책'],
+    open: '2026-10-15',
+    close: '2026-11-15',
+    summary: '장애인 고용과 관련한 정책지원, 제도개선, 평가/분석, 현장적용, 고용정보개발 5개 분야의 연구과제 제안서를 받았습니다. 장애인 고용 연구에 관심 있는 누구나(공단 직원 제외) 이메일로 제출할 수 있었습니다.',
+    url: 'https://www.syu.ac.kr/rnd/%ed%95%9c%ea%b5%ad%ec%9e%a5%ec%95%a0%ec%9d%b8%ea%b3%b5%eb%8b%a8-%ea%b3%a0%ec%9a%a9%ea%b0%9c%eb%b0%9c%ec%9b%90-2027%eb%85%84-edi-%ec%97%b0%ea%b5%ac%ea%b3%bc%ec%a0%9c-%ea%b3%b5%eb%aa%a8-%ec%95%88/',
+    source: '삼육대학교 산학협력단 게시(원공고: 한국장애인고용공단 고용개발원)',
+    checked: '2026-12-14'
   },
   {
     id: 'motir-robot-2026-2',
@@ -163,6 +177,8 @@ var ANNUAL_CYCLE = [
   { name: '국립재활원 연구용역(수시)', org: '보건복지부 · 국립재활원 (나라장터 입찰)', when: '예: 보조기기 산업 실태조사 2026.4.9 ~ 4.20, 보조기기 후속 R&D 상세기획 6.10 ~ 6.22', months: [4, 6], url: 'https://www.nrc.go.kr/nrc/board/boardView.do?no=24026&menu_cd=01_02&board_id=NRC_NOTICE_BOARD&bn=newsView&fno=2&pageIndex=1' },
   { name: '로봇산업기술개발사업 제2차', org: '산업통상부 · 한국산업기술기획평가원', when: '2026.8.13 ~ 9.11', months: [8, 9], url: 'https://www.motir.go.kr/kor/article/ATCLc01b2801b/71273/view' },
   { name: '기초연구사업(개인연구) 1차', org: '과학기술정보통신부 · 한국연구재단', when: '공고 2026.11.5 · 접수 11.25 ~ 12.10', months: [11, 12], url: 'https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024742&ancmPrg=ancmPre' },
+  { name: '정책연구과제 정규 제1차', org: '고용노동부 (24건, 협상에 의한 계약)', when: '사전규격 2026.1.29 · 공고 2.2 ~ 2.13', months: [1, 2], url: 'https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20260200021' },
+  { name: 'EDI 연구과제 공모', org: '고용노동부 · 한국장애인고용공단 고용개발원', when: '2027년 과제 공모 2026.10.15 ~ 11.15', months: [10, 11], url: 'https://www.syu.ac.kr/rnd/%ed%95%9c%ea%b5%ad%ec%9e%a5%ec%95%a0%ec%9d%b8%ea%b3%b5%eb%8b%a8-%ea%b3%a0%ec%9a%a9%ea%b0%9c%eb%b0%9c%ec%9b%90-2027%eb%85%84-edi-%ec%97%b0%ea%b5%ac%ea%b3%bc%ec%a0%9c-%ea%b3%b5%eb%aa%a8-%ec%95%88/' },
   { name: '정책연구용역(수시)', org: '고용노동부', when: '연중 수시 (예: 2026.11 수시 제5차)', months: [], url: 'https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100147' }
 ];
 
